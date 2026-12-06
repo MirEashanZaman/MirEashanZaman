@@ -118,8 +118,7 @@ Full-Stack Software and Distributed Systems Engineer specializing in high-throug
 ### Academic & Technical Publications
 
 - **PharmaTrace: An Event-Sourced Saga Architecture with On-Chain Cryptographic Anchoring for DSCSA-Compliant Pharmaceutical Traceability**  
-  *Mir Eashan Zaman* — Department of Computer Science and Engineering, American International University-Bangladesh (AIUB).  
-  *Target Venue:* IEEE International Conference on Blockchain and Cryptocurrency (ICBC).  
+  *Mir Eashan Zaman* — Department of Computer Science and Engineering, American International University-Bangladesh (AIUB).    
   *Keywords:* Distributed Systems, Event Sourcing, Saga State Machine, Ethereum Cancun EVM, Groth16 Zero-Knowledge Proofs, Supply Chain Cryptography.
 
 ---
