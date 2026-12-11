@@ -41,7 +41,6 @@ Full-Stack Software and Distributed Systems Engineer specializing in high-throug
 - **Collateral Bonding & Slashing:** Smart contract escrow requiring logistics carriers to bond collateral, programmatically slashed via Chainlink Automation upon thermal excursion breaches ($2^\circ\text{C}$ to $8^\circ\text{C}$).
 - **Zero-Knowledge Telemetry:** Circom Groth16 ZK-SNARK circuit proving temperature compliance in **0.367 ms** without revealing sensitive transit routes (compressed 128-byte proof).
 - **Physical Packaging Serialization:** GS1 Digital Link Standard v1.2 resolution paired with dynamic challenge-response NFC (NTAG 424 DNA SUN protocol).
-- **Target Publication:** Manuscript submitted to the *IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*.
 
 `Solidity 0.8.26` · `NestJS` · `Next.js 14` · `PostgreSQL` · `Hardhat` · `Circom` · `Docker` · `TypeScript`
 
