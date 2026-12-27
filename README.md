@@ -1,142 +1,111 @@
-<div align="center">
+# Mir Eashan Zaman — Interactive 3D Engineering Portfolio
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B0F17,50:1E293B,100:00D6B4&text=MIR%20EASHAN%20ZAMAN&fontSize=34&fontColor=F8FAFC&fontAlign=50&fontAlignY=42&desc=Full-Stack%20Software%20%E2%80%A2%20Distributed%20Systems%20Engineer&descSize=13&descColor=00D6B4&descAlignY=65&animation=fadeIn" alt="Mir Eashan Zaman Banner" />
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-2dd4bf?style=flat-square&logo=githubpages&logoColor=0b0d11)](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
+[![Three.js](https://img.shields.io/badge/Three.js-0.170-12151c?style=flat-square&logo=threedotjs&logoColor=eef0f5)](https://threejs.org/)
+[![Motion.dev](https://img.shields.io/badge/Motion.dev-11.15-12151c?style=flat-square)](https://motion.dev/)
+[![Firebase](https://img.shields.io/badge/Firebase-10.7-12151c?style=flat-square&logo=firebase&logoColor=2dd4bf)](https://firebase.google.com/)
+[![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Actions-12151c?style=flat-square&logo=githubactions&logoColor=eef0f5)](.github/workflows/deploy.yml)
 
-<br/>
+**Live Site:** [https://mireashanzaman.github.io/MirEashanZaman-Portfolio/](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2600&pause=1000&color=00D6B4&background=00000000&center=true&vCenter=true&width=750&height=35&lines=Distributed+Systems+%E2%80%A2+Event-Sourcing+%E2%80%A2+Saga+Orchestration;Smart+Contract+Security+%E2%80%A2+Zero-Knowledge+Proofs+%E2%80%A2+EVM;Production+Full-Stack+%E2%80%A2+NestJS+%E2%80%A2+Next.js+14%2F16+%E2%80%A2+PostgreSQL" alt="Typing Subtitle" />
-</a>
-
-<br/>
-
-<a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/MirEashanZaman"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-00D6B4?style=flat-square&logo=googlechrome&logoColor=0B0F17" alt="Portfolio" /></a>
-<a href="mailto:23-51726-2@student.aiub.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br/><br/>
-
-</div>
+A zero-build, spatial 3D engineering portfolio built with **Three.js WebGL**, **Motion.dev**, **21st.dev-inspired interactive UI components**, and **Firebase** cloud CMS. Designed around an ink-slate and signal-teal technical aesthetic with full Dark/Light theme support, keyboard-first navigation, and live architecture/workflow inspection for 20 shipped repositories.
 
 ---
 
-### Executive Profile
+## Key Features
 
-Full-Stack Software and Distributed Systems Engineer specializing in high-throughput event-driven architectures, smart contract engineering, and enterprise regulatory compliance systems. Experienced in designing resilient distributed Saga state machines, deterministic AI safety guardrails, and privacy-preserving zero-knowledge cryptographic proofs.
+### Interactive 3D WebGL & Spatial UI
+- **Live Three.js Scene:** Dual-axis rotating wireframe icosahedron and inner octahedron, tilted orbital rings with orbiting satellite nodes, undulating 3D wireframe terrain grid, and 260 depth-distributed spatial particles.
+- **Dynamic Camera Choreography:** Smooth mouse-tracked camera orbit, scroll-depth elevation, per-page camera angle presets across all 6 views, and live Dark/Light theme color synchronization—with an automatic 2D Canvas topographic mesh fallback if WebGL is unavailable.
+- **3D Tilt & Spotlight Surfaces:** Pointer-tracked radial border glint (`--mx` / `--my`) and damped `±7.5°` 3D perspective tilt with elevated `translateZ` inner layers on desktop.
 
-- **Core Engineering:** Distributed transaction orchestration (Saga with compensating rollbacks), Event Sourcing, CQRS, and on-chain Merkle anchoring.
-- **Blockchain & Security:** EVM smart contract design (Solidity 0.8.26, Cancun EVM), Groth16 ZK-SNARK verifiers, ERC-1155 digital twins, and ERC-4337 account abstraction paymasters.
-- **Enterprise Standards:** Systems designed to satisfy US FDA DSCSA Title II, FDA 21 CFR Part 11 ALCOA+, and ISO 9001 compliance standards.
+### Motion.dev Choreography
+- **Physics-Driven Indicators:** Spring-animated sliding pills (`stiffness: 460, damping: 36`) in the primary navigation bar and project category filter bar.
+- **Off-Screen 3D Entrances:** Viewport-scaled directional fly-in transitions (`rotateY`, scale, and blur-to-sharp) across every page with scroll-triggered `inView` reveals and an automatic native Web Animations API (WAAPI) + `IntersectionObserver` fallback.
+- **Tactile Micro-Interactions:** Magnetic spring hero CTAs, animated repository stat counters, Ken Burns animated portrait and photography gallery tiles, and full `prefers-reduced-motion` support.
 
----
+### 21st.dev-Inspired Interactive Components
+- **Hero Flagship System Switcher:** Interactive 4-system architecture console (`AI Support`, `KothaGuard`, `Teach Me Back`, `Oil Supply`) with an animated vertical data-packet rail, live SVG telemetry waveform, and auto-cycling layer inspector.
+- **Project Workflow Modal:** One-click 4-step architecture breakdown modal on flagship project cards with engineering metrics and direct links to live demos, videos, repositories, and Android APKs.
+- **Command Palette (`Ctrl + K` / `⌘K`):** Keyboard-navigable quick launcher (`↑`/`↓`/`Enter`/`Esc`) to jump between pages, search and open all 20 projects, copy email, or switch themes.
+- **Live Search & Categorization:** Real-time stack/name filtering across **AI & Enterprise**, **C# & .NET**, **Management**, and **Games & 3D**.
 
-### Featured Systems & Engineering Case Studies
-
-#### 1. PharmaTrace // Enterprise Pharmaceutical Traceability Platform
-*DSCSA Title II & GxP compliant anti-counterfeiting network combining Event Sourcing with EVM cryptographic anchoring.*
-
-- **High-Throughput Saga Engine:** Off-chain distributed state machine handling **2,378,398 ops/sec** (0.32 $\mu$s mean latency) with automated quarantine and recall circuit breakers.
-- **On-Chain Cryptographic Anchoring:** Batch attestation aggregating off-chain events into Merkle trees committed to EVM contracts at **43,500+ events/sec**.
-- **Collateral Bonding & Slashing:** Smart contract escrow requiring logistics carriers to bond collateral, programmatically slashed via Chainlink Automation upon thermal excursion breaches ($2^\circ\text{C}$ to $8^\circ\text{C}$).
-- **Zero-Knowledge Telemetry:** Circom Groth16 ZK-SNARK circuit proving temperature compliance in **0.367 ms** without revealing sensitive transit routes (compressed 128-byte proof).
-- **Physical Packaging Serialization:** GS1 Digital Link Standard v1.2 resolution paired with dynamic challenge-response NFC (NTAG 424 DNA SUN protocol).
-
-`Solidity 0.8.26` · `NestJS` · `Next.js 14` · `PostgreSQL` · `Hardhat` · `Circom` · `Docker` · `TypeScript`
-
-[Repository](https://github.com/MirEashanZaman/pharma-trace) · [Architecture Video Walkthrough](https://youtu.be/_FZelSTRM6g?si=TDKKbgOwiqq4Dijc)
+### Firebase Cloud CMS & Admin Edit Mode
+- **Authenticated Inline Editing:** Admin sign-in via Firebase Auth enables inline `contentEditable` updates, project/certification management, PDF resume uploads, and social link sync to Firestore.
+- **Cloud Photography Pipeline:** Client-side image compression with automatic HEIC-to-JPEG conversion (`heic2any`), Firebase Storage uploads, full-screen lightbox (`Esc` / backdrop close), and legacy IndexedDB photo migration.
 
 ---
 
-#### 2. Student Tuition Payment Agent // FinTechathon 2026 International Track
-*Autonomous cross-border remittance agent engineered with strict deterministic safety guardrails.*
+## System Architecture
 
-- **Deterministic Safety Pipeline:** 3-tier permission matrix (`READ_ONLY`, `DRAFT`, `EXECUTE`) preventing unauthorized autonomous balance mutations.
-- **Saga Orchestrator:** Multi-step transactional transfers with automated compensating rollbacks to eliminate balance desynchronization.
-- **Cryptographic Security:** `scrypt` key derivation, SHA-256 transaction fingerprints, step-up 2FA OTP, and tamper-evident A4 payment certificates.
-- **Rigorously Tested:** 80 automated unit and integration tests executing on continuous GitHub Actions CI.
-
-`NestJS` · `Next.js 14` · `Gemini AI Agent` · `PostgreSQL` · `Docker` · `Zod` · `TypeScript`
-
-[Repository](https://github.com/MirEashanZaman/student-tuition-payment-agent) · [Video Walkthrough](https://drive.google.com/drive/folders/1lggYZhSiE72cKdziaNC_jzMLKfl3iRHt?usp=drive_link) · [Demo Script](https://github.com/MirEashanZaman/student-tuition-payment-agent/blob/main/docs/DEMO_SCRIPT.md)
-
----
-
-#### 3. Downstream Petroleum Supply Chain & Telematics ERP
-*Production enterprise resource planning and real-time fleet telematics system deployed across web and mobile.*
-
-- **Real-Time Telematics Radar:** Live GPS tanker telematics, interactive corridor plotting, and automated driver geofencing.
-- **Duplex Messaging:** Pusher WebSocket infrastructure for low-latency dispatch updates, fulfillment alerts, and customer notifications.
-- **Regulatory Invoicing:** Automated Bill of Lading (BOL) generation and digital electronic Proof of Delivery (e-POD) verification.
-- **Cross-Platform Deployment:** Next.js 16 web administration portal alongside a native Android production build via Capacitor.
-
-`Next.js 16` · `React 19` · `NestJS` · `PostgreSQL` · `TypeORM` · `Pusher` · `Capacitor (Android)`
-
-[Live Web Platform](https://oil-supply-and-delivery-management.vercel.app/) · [Download Native APK](https://drive.google.com/file/d/17powG4Vv6PfM3D-qfFs0M61HPuJGXPQc/view?usp=drive_link) · [Frontend Repository](https://github.com/MirEashanZaman/oil-supply-and-delivery-management-system-frontend) · [Backend Repository](https://github.com/MirEashanZaman/Oil-Supply-Delivery-Management-System-Backend)
-
----
-
-### High-Level System Architecture
-
-```text
- ┌──────────────────────┐          REST / WebSocket          ┌──────────────────────────────────────────────┐
- │  Next.js 14/16 Web   │ ─────────────────────────────────► │              NestJS API GATEWAY              │
- ├──────────────────────┤                                    ├──────────────────────────────────────────────┤
- │  Capacitor Android   │ ─────────────────────────────────► │  • Scrypt Authentication & JWT RBAC          │
- └──────────────────────┘                                    │  • Request Sanitation & Zod Validation       │
-                                                             │  • Distributed Saga Orchestrator             │
-                                                             └──────────────────────┬───────────────────────┘
-                                                                                    │
-                                           ┌────────────────────────────────────────┴────────────────────────────────────────┐
-                                           ▼                                                                                 ▼
-                    ┌──────────────────────────────────────────────┐                                  ┌──────────────────────────────────────────────┐
-                    │            OFF-CHAIN PERSISTENCE             │                                  │          EVM SMART CONTRACT LAYER            │
-                    ├──────────────────────────────────────────────┤                                  ├──────────────────────────────────────────────┤
-                    │  • PostgreSQL (Append-Only Event Store)      │                                  │  • PharmaTraceAttestation (Merkle Roots)     │
-                    │  • Redis (Cache & Resilient State Fallback)  │ ─── [Merkle Batch Attestation] ──►  • PharmaDigitalTwin (ERC-1155 Lifecycle)    │
-                    │  • Audit Logging & ALCOA+ Trace Records      │                                  │  • CarrierStakingEscrow (Chainlink Automation│
-                    └──────────────────────────────────────────────┘                                  │  • ZkColdChainVerifier (Groth16 Pairing)     │
-                                                                                                      └──────────────────────────────────────────────┘
+```mermaid
+flowchart LR
+  UI["index.html + styles.css"] --> App["app.js (ES Modules)"]
+  App --> Three["Three.js 0.170 WebGL Scene"]
+  App --> Motion["Motion.dev 11.15 + WAAPI Fallback"]
+  App --> Cmd["Command Palette & Workflow Modals"]
+  App --> FB["Firebase (Auth · Firestore · Storage)"]
+  Repo["GitHub main branch"] --> Actions["GitHub Actions (deploy.yml)"]
+  Actions --> Pages["GitHub Pages"]
 ```
 
 ---
 
-### Technical Proficiencies
+## Project Structure
 
-| Domain | Core Technologies & Tooling |
-| :--- | :--- |
-| **Distributed Systems & Architecture** | Event Sourcing, CQRS, Saga Pattern, Microservices, RESTful APIs, WebSockets, Pusher |
-| **Blockchain & Cryptography** | Solidity (`0.8.26`, Cancun EVM, via-IR), Hardhat, Ethers.js, ERC-1155, ERC-4337, Circom, Groth16 ZK-SNARKs |
-| **Backend Engineering** | NestJS, Node.js, TypeScript, C# (.NET Core), Express, Dependency Injection, Swagger / OpenAPI |
-| **Data Persistence & Caching** | PostgreSQL, Redis, TypeORM, Prisma, Data Modeling, Query Optimization |
-| **Frontend & Cross-Platform** | Next.js (App Router), React 18/19, TypeScript, Tailwind CSS, Capacitor (Native Android), HTML5 Canvas |
-| **DevOps & Quality Assurance** | Docker, Docker Compose, GitHub Actions CI/CD, Jest, Supertest, Linux / Shell Scripting |
-
----
-
-### Academic & Technical Publications
-
-- **PharmaTrace: An Event-Sourced Saga Architecture with On-Chain Cryptographic Anchoring for DSCSA-Compliant Pharmaceutical Traceability**  
-  *Mir Eashan Zaman* — Department of Computer Science and Engineering, American International University-Bangladesh (AIUB).    
-  *Keywords:* Distributed Systems, Event Sourcing, Saga State Machine, Ethereum Cancun EVM, Groth16 Zero-Knowledge Proofs, Supply Chain Cryptography.
+```text
+.
+├── index.html                    # Semantic SPA shell, 6 pages, Command Palette, Workflow Modal & Lightbox
+├── styles.css                    # Ink-slate/signal-teal design tokens, 3D depth layers, mobile-safe responsive grid
+├── app.js                        # Three.js 3D scene, Motion.dev animations, 20-project catalog, Firebase CMS
+├── .nojekyll                     # Disables Jekyll processing on GitHub Pages
+└── .github/
+    └── workflows/
+        └── deploy.yml            # Automated GitHub Pages build & deployment workflow
+```
 
 ---
 
-<div align="center">
+## Tech Stack
 
-### System Activity & Verification
+| Layer | Technologies |
+| --- | --- |
+| **Core** | HTML5, CSS3 Custom Properties, Vanilla JavaScript (ES Modules) |
+| **3D & Motion** | Three.js `0.170.0`, Motion.dev `11.15.0`, Web Animations API, IntersectionObserver |
+| **Typography** | IBM Plex Sans, IBM Plex Mono (`tabular-nums`) |
+| **Backend / CMS** | Firebase Auth, Cloud Firestore, Firebase Storage, `heic2any` |
+| **CI/CD & Hosting** | GitHub Actions, GitHub Pages |
 
-<a href="https://github.com/MirEashanZaman">
-  <img height="150" src="https://streak-stats.demolab.com/?user=MirEashanZaman&theme=dark&hide_border=true&background=0B0F17&ring=00D6B4&fire=00D6B4&currStreakLabel=00D6B4" alt="GitHub Streak" />
-</a>
+---
 
-<br/><br/>
+## Local Development
 
-<a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/MirEashanZaman"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+Because `app.js` loads as an ES module (`<script type="module" src="app.js">`), serve the directory over a local HTTP server rather than opening `index.html` directly via `file://`:
 
-<br/><br/>
+```bash
+# Clone the repository
+git clone https://github.com/MirEashanZaman/MirEashanZaman-Portfolio.git
+cd MirEashanZaman-Portfolio
 
-<sub>Engineered by <b>Mir Eashan Zaman</b> • Focused on Distributed Reliability, Cryptographic Guarantees & Real-World Impact</sub>
+# Run a lightweight local server (pick any)
+npx serve .
+# or
+python -m http.server 8080
+```
 
-</div>
+Then open `http://localhost:3000` (or `http://localhost:8080`) in your browser.
+
+---
+
+## Deployment
+
+Pushing to the `main` branch automatically triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which packages the root static files and deploys directly to GitHub Pages.
+
+---
+
+## Contact
+
+- **Portfolio:** [mireashanzaman.github.io/MirEashanZaman-Portfolio](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
+- **GitHub:** [github.com/MirEashanZaman](https://github.com/MirEashanZaman)
+- **LinkedIn:** [linkedin.com/in/mir-eashan-zaman-319474343](https://linkedin.com/in/mir-eashan-zaman-319474343)
+- **Email:** mireashanzaman@gmail.com
