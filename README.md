@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00D9FF?style=for-the-badge&logo=three.js&logoColor=white" alt="My Portfolio"/>
+  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=three.js&logoColor=white" alt="My Portfolio"/>
 </a>
   <a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LINKEDIN-111B22?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
   <a href="https://learn.microsoft.com/en-us/users/mireashanzaman-0225/"><img src="https://img.shields.io/badge/MICROSOFT_LEARN-111B22?style=for-the-badge&logo=microsoft&logoColor=F1FAF9" alt="Microsoft Learn"/></a>
