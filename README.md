@@ -1,72 +1,102 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0D11,45:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=38&fontColor=EEF0F5&fontAlign=50&fontAlignY=38&desc=Interactive%203D%20Spatial%20Engineering%20Portfolio&descSize=15&descColor=2DD4BF&descAlignY=60&animation=fadeIn" alt="Mir Eashan Zaman 3D Portfolio Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0D11,45:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=38&fontColor=EEF0F5&fontAlign=50&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20%26%20DevSecOps%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=62&animation=fadeIn" alt="Mir Eashan Zaman Banner" />
 
 <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&height=34&lines=Three.js+WebGL+3D+Core+%E2%80%A2+Orbital+Rings+%E2%80%A2+Undulating+Terrain;Motion.dev+Spring+Physics+%E2%80%A2+Off-Screen+3D+Fly-In+Transitions;21st.dev+Spatial+UI+%E2%80%A2+Cmd%2BK+Palette+%E2%80%A2+Live+Workflow+Inspector;20+Shipped+Repos+%E2%80%A2+Firebase+Cloud+CMS+%E2%80%A2+Zero-Build+ES+Modules" alt="Animated 3D Stack Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Multi-Tenant+AI+SaaS+%E2%80%A2+pgvector+%2B+FORCE+RLS+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+Scam+Defense+%E2%80%A2+Twilio+ConversationRelay+%E2%80%A2+Gemini+AI;Blockchain+%26+ZK+%E2%80%A2+Solidity+ERC-721+%E2%80%A2+Ed25519+IBFT+%E2%80%A2+Groth16;Next.js+15%2F16+%E2%80%A2+NestJS+11+%E2%80%A2+PostgreSQL+16+%E2%80%A2+.NET+10+%E2%80%A2+Three.js+3D" alt="Animated Subtitle" />
 </a>
 
 <br />
 
-[![Launch 3D Portfolio](https://img.shields.io/badge/LAUNCH%20LIVE%203D%20SITE-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=0B0D11)](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
-[![Three.js](https://img.shields.io/badge/Three.js-0.170-12151C?style=for-the-badge&logo=threedotjs&logoColor=2DD4BF)](https://threejs.org/)
-[![Motion.dev](https://img.shields.io/badge/Motion.dev-11.15-12151C?style=for-the-badge&logo=framer&logoColor=EEF0F5)](https://motion.dev/)
-[![Firebase](https://img.shields.io/badge/Firebase-10.7-12151C?style=for-the-badge&logo=firebase&logoColor=2DD4BF)](https://firebase.google.com/)
+[![3D Portfolio](https://img.shields.io/badge/3D%20PORTFOLIO-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11)](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-12151C?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://linkedin.com/in/mir-eashan-zaman-319474343)
+[![Microsoft Learn](https://img.shields.io/badge/MICROSOFT%20LEARN-12151C?style=for-the-badge&logo=microsoft&logoColor=EEF0F5)](https://learn.microsoft.com/en-us/users/mireashanzaman-0225/)
+[![Email](https://img.shields.io/badge/EMAIL-12151C?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:mireashanzaman@gmail.com)
 
 </div>
 
 ---
 
-## 3D Spatial Architecture
+### Engineering Profile
+
+Computer Science & Engineering student (11th semester) at **American International University-Bangladesh (AIUB)** focused on multi-tenant SaaS, distributed backend APIs, autonomous AI agents, Voice AI fraud defense, and verifiable security architecture.
 
 ```text
-                      ┌─────────────────────────────────────────────┐
-                      │         Z-LAYER +24px  (FLOATING UI)        │
-                      │   Cmd+K Palette · Workflow Modal · Toast    │
-                      └──────────────────────┬──────────────────────┘
-                                             │
-                 ┌───────────────────────────▼───────────────────────────┐
-                 │        Z-LAYER +12px  (3D TILT & SPOTLIGHT CARDS)     │
-                 │  Hero 4-System Switcher · 20 Project Cards · Gallery  │
-                 │   perspective(1100px) · rotateX/Y(±7.5°) · translateZ │
-                 └───────────────────────────┬───────────────────────────┘
-                                             │
-            ┌────────────────────────────────▼────────────────────────────────┐
-            │         Z-LAYER 0px  (MOTION.DEV CHOREOGRAPHY ENGINE)           │
-            │   Spring Nav Pill · Off-Screen 3D Fly-In · Magnetic CTAs        │
-            └────────────────────────────────┬────────────────────────────────┘
-                                             │
-       ┌─────────────────────────────────────▼─────────────────────────────────────┐
-       │             Z-LAYER -100px  (THREE.JS WEBGL 3D CANVAS)                    │
-       │  Icosahedron Core + Inner Octahedron · Dual Orbital Rings + Satellites    │
-       │  Undulating 3D Wireframe Terrain · 260 Spatial Particles · Camera Orbit   │
-       └───────────────────────────────────────────────────────────────────────────┘
+         ┌─────────────────────────────────────────────────────────────────┐
+         │  MIR EASHAN ZAMAN  ·  DHAKA, BANGLADESH  ·  BSc CSE @ AIUB      │
+         ├──────────────────────┬────────────────────┬─────────────────────┤
+         │  20+ Featured Repos  │  8 AI & Enterprise │  10+ Live Apps      │
+         └──────────────────────┴────────────────────┴─────────────────────┘
 ```
 
 ---
 
-## Interactive 3D & Spatial Highlights
+### Flagship AI & Enterprise Systems
+
+| # | Project | Architecture & Engineering Highlights | Links |
+| :---: | :--- | :--- | :--- |
+| `01` | **AI Customer Support Platform** | Multi-tenant B2B SaaS · Neon PostgreSQL 16 (`pgvector` + `FORCE RLS` across 6 tables) · 4-stage RabbitMQ Saga + DLQ · Claude RAG citations · **104-Q eval suite** · Shadow DOM widget · Socket.io handoff · CodeQL/Gitleaks/Trivy/OWASP ZAP CI | [Live App](https://ai-support-platform-dashboard.onrender.com) · [Video](https://youtu.be/4RMNgwlf0S0) · [Repo](https://github.com/MirEashanZaman/ai-support-platform) |
+| `02` | **KothaGuard: Scam Shield** | **Twilio Voice AI Hackathon** · Answers suspicious mobile-banking calls in Bangla via ConversationRelay (DTMF `2` English fallback) · Gemini `0–100` live risk scoring + DLP OTP/PIN redaction · Deduplicated Twilio SMS alerts · Next.js live dashboard | [Live App](https://kothaguard-scam-shield.netlify.app/) · [Repo](https://github.com/MirEashanZaman/KothaGuard-Scam-Shield) |
+| `03` | **Teach Me Back + Cert Node** | Active-recall CS workspace (16 topics, `0–100` scoring, misconception detection) · Independent **4-validator IBFT** Ed25519 permissioned certificate node · RFC 8785 sealing · PostgreSQL 16 fault-hardening · Optional Rust/Axum API | [Live App](https://teach-me-back.vercel.app/) · [Repo](https://github.com/MirEashanZaman/Teach-Me-Back) |
+| `04` | **Student Tuition Payment Agent** | **FinTechathon 2026 (WeBank International Track)** · Autonomous BDT cross-border tuition agent · `READ_ONLY / DRAFT / EXECUTE` guardrails · Saga rollbacks · Step-up OTP 2FA · Verifiable PDF certificates · Installable PWA | [Live App](https://student-tuition-payment-agent.vercel.app/) · [Video](https://drive.google.com/drive/folders/1lggYZhSiE72cKdziaNC_jzMLKfl3iRHt?usp=drive_link) · [Repo](https://github.com/MirEashanZaman/student-tuition-payment-agent) |
+| `05` | **PharmaTrace-ES** | Blockchain pharmaceutical track-and-trace · NestJS 11 Event Sourcing, CQRS & Saga custody handovers · **11 Solidity contracts** (ERC-721, escrow, ERC-4337) · Groth16 ZK cold-chain proofs · **158 backend + 95 contract tests passing** | [Live App](https://pharma-trace-frontend.vercel.app) · [Repo](https://github.com/MirEashanZaman/pharma-trace) |
+| `06` | **Oil Supply & Delivery Platform** | 5-portal petroleum ERP (`Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL`, `Redis`, `RabbitMQ`) · Leaflet GIS fleet radar · ISO 9001/BOL invoicing · Pusher live telemetry · Compliance RAG · Capacitor Android APK | [Live App](https://oil-supply-and-delivery-management.vercel.app) · [APK](https://drive.google.com/file/d/17powG4Vv6PfM3D-qfFs0M61HPuJGXPQc/view?usp=drive_link) · [Frontend](https://github.com/MirEashanZaman/oil-supply-and-delivery-management-system-frontend) · [Backend](https://github.com/MirEashanZaman/Oil-Supply-Delivery-Management-System-Backend) |
+| `07` | **Fearless Draft Organizer** | Standalone LoL Bo3/Bo5 esports draft engine · 20-step tournament state machine · `SOFT` & `HARD` Fearless lock rules · AD/AP/Hybrid/Tank composition analytics & coach notes | [Live App](https://fearless-draft-organizer.vercel.app) · [Repo](https://github.com/MirEashanZaman/fearless-draft-organizer) |
+
+---
+
+### Interactive System Workflows
+
+<details>
+<summary><b>View Flagship System Architecture Flow</b></summary>
+
+```mermaid
+flowchart LR
+  subgraph AI["AI & Voice Systems"]
+    W1["Shadow DOM / Twilio Voice"] --> G1["NestJS 11 + WSS Gateway"]
+    G1 --> Q1["RabbitMQ Saga + DLQ"]
+    Q1 --> DB1["PostgreSQL 16 (pgvector + FORCE RLS)"]
+    G1 --> LLM["Claude RAG / Gemini Risk Scorer"]
+  end
+
+  subgraph WEB3["Verifiable & Trust Layer"]
+    ES["CQRS + Event Sourcing"] --> SC["Solidity ERC-721 / Groth16 ZK"]
+    ES --> IBFT["Ed25519 4-Validator IBFT Node"]
+  end
+```
+
+</details>
+
+---
+
+### C# & .NET · Management Systems · Games & 3D
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Three.js WebGL 3D Engine</h3>
+    <td width="33%" valign="top">
+      <h4>C# &amp; .NET</h4>
       <ul>
-        <li><b>Geometric Core:</b> Dual-axis rotating wireframe icosahedron with a counter-rotating inner octahedron.</li>
-        <li><b>Orbital Telemetry:</b> Two tilted torus rings with live orbiting signal-teal satellite nodes.</li>
-        <li><b>3D Terrain & Particles:</b> Real-time sine-wave wireframe floor beneath 260 depth-sorted particles.</li>
-        <li><b>Per-Page 3D Camera:</b> Smoothly orbits with cursor movement, scroll depth, and shifts camera presets on every page switch.</li>
-        <li><b>Resilient Fallback:</b> Automatically falls back to a 60fps 2D topographic dot-wave canvas if WebGL is unavailable.</li>
+        <li><a href="https://github.com/MirEashanZaman/E-Commerce-web-application"><b>E-Commerce Web App (.NET 10)</b></a><br/>ASP.NET Core MVC, EF Core 10, SQL Server, Identity</li>
+        <li><a href="https://github.com/MirEashanZaman/Car-Showroom-Management-System"><b>Car Showroom System</b></a><br/>C#, WinForms, ADO.NET, SQL Server, EMI plans</li>
+        <li><a href="https://github.com/MirEashanZaman/ASP.NET"><b>ASP.NET Enterprise Core</b></a><br/>C#, ASP.NET, LINQ, Entity Framework</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-      <h3>Motion.dev + 21st.dev Spatial UI</h3>
+    <td width="33%" valign="top">
+      <h4>Management Systems</h4>
       <ul>
-        <li><b>3D Off-Screen Entrances:</b> Photos, cards, and headings swoop in from outside the viewport with <code>rotateY(±20°)</code>, scale, and blur-to-sharp transitions.</li>
-        <li><b>Spring Sliding Pills:</b> Physics-driven active indicators (<code>stiffness: 460, damping: 36</code>) across nav links and project filters.</li>
-        <li><b>Spotlight & 3D Tilt:</b> Cursor-tracked radial border glint (<code>--mx</code>/<code>--my</code>) with damped <code>±7.5°</code> tilt and lifted inner layers.</li>
-        <li><b>Command Palette:</b> Full keyboard-driven <code>Ctrl+K</code> / <code>⌘K</code> launcher for pages, all 20 repos, theme switching, and clipboard actions.</li>
-        <li><b>WAAPI Fallback:</b> Native Web Animations API + <code>IntersectionObserver</code> ensures 60fps motion even offline.</li>
+        <li><a href="https://github.com/MirEashanZaman/Blood_Bridge"><b>Blood Bridge</b></a><br/>PHP, MySQL, MVC, 4-role donor matching</li>
+        <li><a href="https://github.com/MirEashanZaman/Hotel-Management-System"><b>Hotel Management</b></a><br/>PHP, MySQL, JS, dashboards &amp; invoicing</li>
+        <li><a href="https://github.com/MirEashanZaman/Pharmacy_Management_System"><b>Pharmacy POS</b></a><br/>PHP, MySQL, batch expiry &amp; PDF bills</li>
+        <li><a href="https://github.com/MirEashanZaman/Travel-Guide"><b>Travel Guide</b></a><br/>PHP, MySQL, AJAX, itinerary planner</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Games &amp; 3D</h4>
+      <ul>
+        <li><a href="https://sector-zero-owj7.onrender.com"><b>Sector Zero (3D FPS)</b></a> · <a href="https://github.com/MirEashanZaman/sector-zero">Repo</a><br/>Three.js 0.187, WebSockets (<code>ws</code>), GLB 3D</li>
+        <li><a href="https://chess-master-play.netlify.app/"><b>Chess Master</b></a> · <a href="https://github.com/MirEashanZaman/Chess-Master">Repo</a><br/>Vanilla JS, Minimax AI</li>
+        <li><a href="https://neon-strike01.netlify.app/"><b>Neon Strike</b></a> · <a href="https://github.com/MirEashanZaman/Neon-Strike">Repo</a><br/>HTML5 Canvas 2D shooter</li>
+        <li><a href="https://sky-dasher.netlify.app/"><b>Sky Dasher</b></a> &amp; <a href="https://snake-game-nostalgia.netlify.app/"><b>Retro Snake</b></a></li>
       </ul>
     </td>
   </tr>
@@ -74,84 +104,28 @@
 
 ---
 
-## Live 3D Render & Data Pipeline
-
-```mermaid
-flowchart LR
-  Input["Cursor · Scroll · Keyboard (Ctrl+K)"] --> Camera["Three.js 3D Camera & Tilt"]
-  Input --> Motion["Motion.dev 11.15 / WAAPI"]
-  UI["index.html + styles.css"] --> App["app.js (ES Modules)"]
-  App --> Camera
-  App --> Motion
-  App --> Inspector["4-System Hero Switcher & Workflow Modal"]
-  App --> Firebase["Firebase Auth · Firestore · Storage"]
-  Firebase --> HEIC["heic2any Compression & Cloud Sync"]
-  Git["GitHub main branch"] --> CI["GitHub Actions (deploy.yml)"]
-  CI --> Live["GitHub Pages (Live 3D Site)"]
-```
-
----
-
-## Inspectable Flagship Workflows Built Into the Site
-
-<details open>
-<summary><b>01 · AI Customer Support Platform (Multi-Tenant B2B SaaS)</b></summary>
-<br />
-Neon PostgreSQL 16 (<code>pgvector</code> + <code>FORCE RLS</code> across 6 tenant-scoped tables), 4-stage RabbitMQ ingestion Saga with DLQ, Claude RAG citations, 104-question evaluation suite, Shadow DOM widget, Socket.io live human handoff, and CodeQL/Gitleaks/Trivy/OWASP ZAP CI.
-</details>
-
-<details>
-<summary><b>02 · KothaGuard: Scam Shield (Twilio Voice AI Hackathon)</b></summary>
-<br />
-Bangla Voice AI phone bodyguard using Twilio ConversationRelay WebSockets (DTMF <code>2</code> English fallback), Gemini 0–100 live fraud risk scoring with DLP PIN/OTP redaction, deduplicated Twilio SMS alerts, and a live Next.js monitoring dashboard.
-</details>
-
-<details>
-<summary><b>03 · Teach Me Back + Ed25519 Certificate Node</b></summary>
-<br />
-Active-recall CS workspace (16 topics, 0–100 concept scoring, misconception detection) paired with a 4-validator IBFT permissioned Ed25519 certificate blockchain, fail-closed RFC 8785 sealing, PostgreSQL 16 fault-hardening, and optional Rust/Axum API.
-</details>
-
-<details>
-<summary><b>04 · Oil Supply & Delivery Platform + PharmaTrace-ES + Sector Zero 3D</b></summary>
-<br />
-5-portal petroleum logistics ERP (Next.js 15, NestJS 11, RabbitMQ, Redis, Leaflet GIS, Capacitor Android APK), blockchain pharmaceutical provenance (11 Solidity contracts, Groth16 ZK proofs, 158+95 tests), and a live Three.js + WebSockets 3D multiplayer FPS.
-</details>
-
----
-
-## Repository Blueprint
-
-```text
-MirEashanZaman-Portfolio/
-├── index.html                    # Semantic SPA (6 views, Cmd+K palette, Workflow modal, Lightbox)
-├── styles.css                    # Ink-slate/teal tokens, 3D perspective stage, mobile-safe grid
-├── app.js                        # Three.js 3D engine, Motion.dev + WAAPI, 20 projects, Firebase CMS
-├── .nojekyll                     # Direct static serving on GitHub Pages
-└── .github/workflows/deploy.yml  # Automated CI/CD deployment pipeline
-```
-
----
-
-## Run Locally
-
-Serve over a local HTTP server so ES modules (`app.js`) load cleanly without `file://` CORS restrictions:
-
-```bash
-git clone https://github.com/MirEashanZaman/MirEashanZaman-Portfolio.git
-cd MirEashanZaman-Portfolio
-npx serve .
-```
-
----
+### Tech Stack
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2DD4BF?style=flat-square&logo=googlechrome&logoColor=0B0D11)](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-12151C?style=flat-square&logo=github&logoColor=EEF0F5)](https://github.com/MirEashanZaman)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF)](https://linkedin.com/in/mir-eashan-zaman-319474343)
-[![Email](https://img.shields.io/badge/Email-12151C?style=flat-square&logo=gmail&logoColor=2DD4BF)](mailto:mireashanzaman@gmail.com)
+| Domain | Stack |
+| :--- | :--- |
+| **Frontend & Mobile** | `TypeScript` · `Next.js 15/16` · `React 19` · `Tailwind CSS` · `Shadow DOM` · `Three.js` · `Motion.dev` · `Capacitor` · `PWA` · `Leaflet GIS` |
+| **Backend & Data** | `NestJS 11` · `Node.js` · `PostgreSQL 16 (pgvector, FORCE RLS)` · `Redis` · `RabbitMQ` · `Socket.io` · `Pusher` · `C# / .NET 10` · `Rust / Axum` · `PHP` |
+| **AI, Voice & Web3** | `Claude API` · `Gemini API` · `RAG & Eval Suites` · `MCP` · `Twilio Voice AI` · `Solidity (ERC-721 / ERC-4337)` · `Hardhat` · `Groth16 ZK` · `Ed25519 IBFT` |
+| **Security & DevOps** | `Docker` · `GitHub Actions` · `CodeQL` · `Gitleaks` · `Trivy` · `OWASP ZAP` · `Jest` · `Helmet` · `scrypt / 2FA` |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF" alt="Footer Wave" />
+</div>
 
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=12151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=A1A8B8" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=12151C&title_color=2DD4BF&text_color=A1A8B8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF" alt="Footer Wave" />
 </div>
