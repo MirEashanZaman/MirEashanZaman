@@ -1,18 +1,18 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070B10,35:101B23,70:0D3B3A,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=42&fontColor=F1FAF9&fontAlign=50&fontAlignY=39&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20DISTRIBUTED%20SYSTEMS%20%E2%80%A2%20AI%20ENGINEERING&descSize=13&descColor=8AF5E6&descAlignY=61&animation=fadeIn" width="100%" alt="Mir Eashan Zaman"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070B10,35:17102B,70:3B1B69,100:A855F7&text=MIR%20EASHAN%20ZAMAN&fontSize=42&fontColor=F8F5FF&fontAlign=50&fontAlignY=39&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20DISTRIBUTED%20SYSTEMS%20%E2%80%A2%20AI%20ENGINEERING&descSize=13&descColor=D8B4FE&descAlignY=61&animation=fadeIn" width="100%" alt="Mir Eashan Zaman"/>
 
 <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=820&height=42&lines=Engineering+reliable+systems%2C+not+just+features.;Multi-tenant+AI+SaaS+%E2%80%A2+RAG+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+fraud+defense+%E2%80%A2+Bangla+%E2%80%A2+Gemini;Blockchain+%E2%80%A2+Zero-Knowledge+Proofs+%E2%80%A2+Verifiable+Trust;Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+.NET+%E2%80%A2+Three.js" alt="Animated engineering focus"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=820&height=42&lines=Engineering+reliable+systems%2C+not+just+features.;Multi-tenant+AI+SaaS+%E2%80%A2+RAG+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+fraud+defense+%E2%80%A2+Bangla+%E2%80%A2+Gemini;Blockchain+%E2%80%A2+Zero-Knowledge+Proofs+%E2%80%A2+Verifiable+Trust;Next.js+%E2%80%A2+NestJS+%E2%80%A2+PostgreSQL+%E2%80%A2+.NET+%E2%80%A2+Three.js" alt="Animated engineering focus"/>
 </a>
 
 <p>
   <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=three.js&logoColor=white" alt="My Portfolio"/>
-</a>
-  <a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LINKEDIN-111B22?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
+    <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-7C3AED?style=for-the-badge&logo=three.js&logoColor=FFFFFF" alt="My Portfolio"/>
+  </a>
+  <a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LINKEDIN-111B22?style=for-the-badge&logo=linkedin&logoColor=A855F7" alt="LinkedIn"/></a>
   <a href="https://learn.microsoft.com/en-us/users/mireashanzaman-0225/"><img src="https://img.shields.io/badge/MICROSOFT_LEARN-111B22?style=for-the-badge&logo=microsoft&logoColor=F1FAF9" alt="Microsoft Learn"/></a>
-  <a href="mailto:mireashanzaman@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111B22?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
+  <a href="mailto:mireashanzaman@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111B22?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email"/></a>
 </p>
 
 </div>
@@ -90,7 +90,7 @@ Blockchain pharmaceutical track-and-trace using NestJS 11 Event Sourcing, CQRS a
 
 Five-portal petroleum ERP: Next.js 15, React 19, NestJS 11, PostgreSQL, Redis, RabbitMQ; Leaflet GIS fleet radar; ISO 9001/BOL invoicing; Pusher live telemetry; compliance RAG; Capacitor Android APK.
 
-[Live app](https://oil-supply-and-delivery-management.vercel.app) · [Android APK](https://drive.google.com/file/d/17powG4Vv6PfM3D-qfFs0M61HPuJGXPQc/view?usp=drive_link) · [Frontend](https://github.com/MirEashanZaman/oil-supply-and-delivery-management-system-frontend) · [Backend](https://github.com/MirEashanZaman/Oil-Supply-Delivery-Management-System-Backend)
+[Live app](https://oil-supply-and-delivery-management.vercel.app) · [Android APK](https://drive.google.com/file/d/17powG4Vv6PfM3D-qfFs0M61HPuJGXPQc/view?usp=drive_link) · [Frontend](https://github.com/MirEashanZaman/oil-supply-delivery-management-system-frontend) · [Backend](https://github.com/MirEashanZaman/Oil-Supply-Delivery-Management-System-Backend)
 
 </td>
 </tr>
@@ -182,10 +182,10 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=0D151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=CFDAD9" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=0D151C&title_color=2DD4BF&text_color=CFDAD9" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=0D151C&title_color=A855F7&icon_color=C084FC&text_color=CFDAD9" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=0D151C&title_color=A855F7&text_color=CFDAD9" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MirEashanZaman&hide_border=true&background=0D151C&ring=2DD4BF&fire=2DD4BF&currStreakLabel=EEF0F5&sideLabels=A1A8B8&currStreakNum=EEF0F5&sideNums=EEF0F5&dates=788094" alt="GitHub contribution streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MirEashanZaman&hide_border=true&background=0D151C&ring=A855F7&fire=C084FC&currStreakLabel=EEF0F5&sideLabels=A1A8B8&currStreakNum=EEF0F5&sideNums=EEF0F5&dates=788094" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -200,6 +200,6 @@ flowchart LR
 <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">3D PORTFOLIO</a> ·
 <a href="https://github.com/MirEashanZaman">GITHUB</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:2DD4BF,55:101B23,100:070B10" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:A855F7,55:17102B,100:070B10" width="100%" alt="Footer"/>
 
 </div>
