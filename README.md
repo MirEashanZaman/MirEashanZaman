@@ -1,38 +1,56 @@
-![Mir Eashan Zaman Banner](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B0D11,50:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=36&fontColor=EEF0F5&fontAlign=50&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=64&animation=fadeIn)
+<!--
+  MIR EASHAN ZAMAN — GitHub Profile README
+  Add this README.md to the root of the repository named: MirEashanZaman
+  Keep assets/3d-profile-animation.gif beside README.md.
+-->
 
-<p align="center">
-  <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Multi-Tenant+AI+SaaS+%E2%80%A2+pgvector+%2B+FORCE+RLS+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+Scam+Defense+%E2%80%A2+Twilio+ConversationRelay+%E2%80%A2+Gemini+AI;Blockchain+%26+ZK+%E2%80%A2+Solidity+ERC-721+%E2%80%A2+Ed25519+IBFT+%E2%80%A2+Groth16;Next.js+15%2F16+%E2%80%A2+NestJS+11+%E2%80%A2+PostgreSQL+16+%E2%80%A2+.NET+10+%E2%80%A2+Three.js+3D" alt="Animated Subtitle" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/"><img src="https://img.shields.io/badge/3D%20PORTFOLIO-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11" alt="3D Portfolio" /></a>
-  <a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LINKEDIN-12151C?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" /></a>
-  <a href="https://learn.microsoft.com/en-us/users/mireashanzaman-0225/"><img src="https://img.shields.io/badge/MICROSOFT%20LEARN-12151C?style=for-the-badge&logo=microsoft&logoColor=EEF0F5" alt="Microsoft Learn" /></a>
-  <a href="mailto:mireashanzaman@gmail.com"><img src="https://img.shields.io/badge/EMAIL-12151C?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
-</p>
+<!-- Animated 3D hero: local GIF asset -->
+<img src="assets/3d-profile-animation.gif" width="100%" alt="Animated 3D Mir Eashan Zaman developer profile banner" />
+
+<h1>Mir Eashan Zaman</h1>
+<h3>Full-Stack Engineer · Distributed Systems · AI Engineer</h3>
+
+<a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Multi-Tenant+AI+SaaS+%E2%80%A2+pgvector+%2B+FORCE+RLS+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+Scam+Defense+%E2%80%A2+Twilio+ConversationRelay+%E2%80%A2+Gemini+AI;Blockchain+%26+ZK+%E2%80%A2+Solidity+ERC-721+%E2%80%A2+Ed25519+IBFT+%E2%80%A2+Groth16;Next.js+15%2F16+%E2%80%A2+NestJS+11+%E2%80%A2+PostgreSQL+16+%E2%80%A2+.NET+10+%E2%80%A2+Three.js+3D" alt="Animated engineering specialties" />
+</a>
+
+<br/>
+
+<a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
+  <img src="https://img.shields.io/badge/3D%20PORTFOLIO-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11" alt="3D Portfolio" />
+</a>
+<a href="https://linkedin.com/in/mir-eashan-zaman-319474343">
+  <img src="https://img.shields.io/badge/LINKEDIN-12151C?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" />
+</a>
+<a href="https://learn.microsoft.com/en-us/users/mireashanzaman-0225/">
+  <img src="https://img.shields.io/badge/MICROSOFT%20LEARN-12151C?style=for-the-badge&logo=microsoft&logoColor=EEF0F5" alt="Microsoft Learn" />
+</a>
+<a href="mailto:mireashanzaman@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-12151C?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" />
+</a>
+
+</div>
 
 ---
 
-### Engineering Profile
+## Engineering Profile
 
 Computer Science & Engineering student (11th semester) at **American International University-Bangladesh (AIUB)** focused on multi-tenant SaaS, distributed backend APIs, autonomous AI agents, Voice AI fraud defense, and verifiable security architecture.
 
 ```text
-         ┌─────────────────────────────────────────────────────────────────┐
-         │  MIR EASHAN ZAMAN  ·  DHAKA, BANGLADESH  ·  BSc CSE @ AIUB      │
-         ├──────────────────────┬────────────────────┬─────────────────────┤
-         │  20+ Featured Repos  │  8 AI & Enterprise │  10+ Live Apps      │
-         └──────────────────────┴────────────────────┴─────────────────────┘
+┌─────────────────────────────────────────────────────────────────┐
+│  MIR EASHAN ZAMAN  ·  DHAKA, BANGLADESH  ·  BSc CSE @ AIUB      │
+├──────────────────────┬────────────────────┬─────────────────────┤
+│  20+ Featured Repos  │  8 AI & Enterprise │  10+ Live Apps      │
+└──────────────────────┴────────────────────┴─────────────────────┘
 ```
 
----
-
-### Flagship AI & Enterprise Systems
+## Flagship AI & Enterprise Systems
 
 | # | Project | Architecture & Engineering Highlights | Links |
-| :---: | :--- | :--- | :--- |
+|:---:|:---|:---|:---|
 | `01` | **AI Customer Support Platform** | Multi-tenant B2B SaaS · Neon PostgreSQL 16 (`pgvector` + `FORCE RLS` across 6 tables) · 4-stage RabbitMQ Saga + DLQ · Claude RAG citations · **104-Q eval suite** · Shadow DOM widget · Socket.io handoff · CodeQL/Gitleaks/Trivy/OWASP ZAP CI | [Live App](https://ai-support-platform-dashboard.onrender.com) · [Video](https://youtu.be/4RMNgwlf0S0) · [Repo](https://github.com/MirEashanZaman/ai-support-platform) |
 | `02` | **KothaGuard: Scam Shield** | **Twilio Voice AI Hackathon** · Answers suspicious mobile-banking calls in Bangla via ConversationRelay (DTMF `2` English fallback) · Gemini `0–100` live risk scoring + DLP OTP/PIN redaction · Deduplicated Twilio SMS alerts · Next.js live dashboard | [Live App](https://kothaguard-scam-shield.netlify.app/) · [Repo](https://github.com/MirEashanZaman/KothaGuard-Scam-Shield) |
 | `03` | **Teach Me Back + Cert Node** | Active-recall CS workspace (16 topics, `0–100` scoring, misconception detection) · Independent **4-validator IBFT** Ed25519 permissioned certificate node · RFC 8785 sealing · PostgreSQL 16 fault-hardening · Optional Rust/Axum API | [Live App](https://teach-me-back.vercel.app/) · [Repo](https://github.com/MirEashanZaman/Teach-Me-Back) |
@@ -41,9 +59,7 @@ Computer Science & Engineering student (11th semester) at **American Internation
 | `06` | **Oil Supply & Delivery Platform** | 5-portal petroleum ERP (`Next.js 15`, `React 19`, `NestJS 11`, `PostgreSQL`, `Redis`, `RabbitMQ`) · Leaflet GIS fleet radar · ISO 9001/BOL invoicing · Pusher live telemetry · Compliance RAG · Capacitor Android APK | [Live App](https://oil-supply-and-delivery-management.vercel.app) · [APK](https://drive.google.com/file/d/17powG4Vv6PfM3D-qfFs0M61HPuJGXPQc/view?usp=drive_link) · [Frontend](https://github.com/MirEashanZaman/oil-supply-and-delivery-management-system-frontend) · [Backend](https://github.com/MirEashanZaman/Oil-Supply-Delivery-Management-System-Backend) |
 | `07` | **Fearless Draft Organizer** | Standalone LoL Bo3/Bo5 esports draft engine · 20-step tournament state machine · `SOFT` & `HARD` Fearless lock rules · AD/AP/Hybrid/Tank composition analytics & coach notes | [Live App](https://fearless-draft-organizer.vercel.app) · [Repo](https://github.com/MirEashanZaman/fearless-draft-organizer) |
 
----
-
-### Interactive System Workflows
+## Interactive System Workflows
 
 <details>
 <summary><b>View Flagship System Architecture Flow</b></summary>
@@ -65,9 +81,7 @@ flowchart LR
 
 </details>
 
----
-
-### C# & .NET · Management Systems · Games & 3D
+## C# & .NET · Management Systems · Games & 3D
 
 <table>
   <tr>
@@ -100,25 +114,31 @@ flowchart LR
   </tr>
 </table>
 
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nestjs,nodejs,postgres,redis,rabbitmq,cs,dotnet,rust,solidity,php,docker,githubactions,threejs&perline=9" alt="Technology stack icons" />
+</div>
+
+## GitHub Activity
+
+<div align="center">
+  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=12151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=A1A8B8" alt="GitHub statistics" />
+  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=12151C&title_color=2DD4BF&text_color=A1A8B8" alt="Most used languages" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MirEashanZaman&hide_border=true&background=12151C&ring=2DD4BF&fire=2DD4BF&currStreakLabel=EEF0F5&sideLabels=A1A8B8&currStreakNum=EEF0F5&sideNums=EEF0F5&dates=788094" alt="GitHub contribution streak" />
+</div>
+
 ---
 
-### Tech Stack
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nestjs,nodejs,postgres,redis,rabbitmq,cs,dotnet,rust,solidity,php,docker,githubactions,threejs&perline=9" alt="Tech Stack Icons" />
-</p>
+### Let's Build the Future Together
 
----
+<a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
+  <img src="https://img.shields.io/badge/Explore%20My%203D%20Portfolio-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11" alt="Explore 3D portfolio" />
+</a>
 
-### GitHub Activity
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF" width="100%" alt="Teal footer wave" />
 
-<p align="center">
-  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=12151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=A1A8B8" alt="GitHub Stats" />
-  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=12151C&title_color=2DD4BF&text_color=A1A8B8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MirEashanZaman&hide_border=true&background=12151C&ring=2DD4BF&fire=2DD4BF&currStreakLabel=EEF0F5&sideLabels=A1A8B8&currStreakNum=EEF0F5&sideNums=EEF0F5&dates=788094" alt="GitHub Streak" />
-</p>
-
-![Footer Wave](https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF)
+</div>
