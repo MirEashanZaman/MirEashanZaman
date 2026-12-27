@@ -1,19 +1,17 @@
-<div align="center">
+![Mir Eashan Zaman Banner](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0D11,45:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=38&fontColor=EEF0F5&fontAlign=50&fontAlignY=38&desc=Full-Stack%20%7C%20Distributed%20Systems%20%7C%20AI%20%26%20DevSecOps%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=62&animation=fadeIn)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0D11,45:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=38&fontColor=EEF0F5&fontAlign=50&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20%26%20DevSecOps%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=62&animation=fadeIn" alt="Mir Eashan Zaman Banner" />
+<p align="center">
+  <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Multi-Tenant+AI+SaaS+%E2%80%A2+pgvector+%2B+FORCE+RLS+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+Scam+Defense+%E2%80%A2+Twilio+ConversationRelay+%E2%80%A2+Gemini+AI;Blockchain+%26+ZK+%E2%80%A2+Solidity+ERC-721+%E2%80%A2+Ed25519+IBFT+%E2%80%A2+Groth16;Next.js+15%2F16+%E2%80%A2+NestJS+11+%E2%80%A2+PostgreSQL+16+%E2%80%A2+.NET+10+%E2%80%A2+Three.js+3D" alt="Animated Subtitle" />
+  </a>
+</p>
 
-<a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=760&height=34&lines=Multi-Tenant+AI+SaaS+%E2%80%A2+pgvector+%2B+FORCE+RLS+%E2%80%A2+RabbitMQ+Sagas;Voice+AI+Scam+Defense+%E2%80%A2+Twilio+ConversationRelay+%E2%80%A2+Gemini+AI;Blockchain+%26+ZK+%E2%80%A2+Solidity+ERC-721+%E2%80%A2+Ed25519+IBFT+%E2%80%A2+Groth16;Next.js+15%2F16+%E2%80%A2+NestJS+11+%E2%80%A2+PostgreSQL+16+%E2%80%A2+.NET+10+%E2%80%A2+Three.js+3D" alt="Animated Subtitle" />
-</a>
-
-<br />
-
-[![3D Portfolio](https://img.shields.io/badge/3D%20PORTFOLIO-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11)](https://mireashanzaman.github.io/MirEashanZaman-Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-12151C?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://linkedin.com/in/mir-eashan-zaman-319474343)
-[![Microsoft Learn](https://img.shields.io/badge/MICROSOFT%20LEARN-12151C?style=for-the-badge&logo=microsoft&logoColor=EEF0F5)](https://learn.microsoft.com/en-us/users/mireashanzaman-0225/)
-[![Email](https://img.shields.io/badge/EMAIL-12151C?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:mireashanzaman@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/"><img src="https://img.shields.io/badge/3D%20PORTFOLIO-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0B0D11" alt="3D Portfolio" /></a>
+  <a href="https://linkedin.com/in/mir-eashan-zaman-319474343"><img src="https://img.shields.io/badge/LINKEDIN-12151C?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" /></a>
+  <a href="https://learn.microsoft.com/en-us/users/mireashanzaman-0225/"><img src="https://img.shields.io/badge/MICROSOFT%20LEARN-12151C?style=for-the-badge&logo=microsoft&logoColor=EEF0F5" alt="Microsoft Learn" /></a>
+  <a href="mailto:mireashanzaman@gmail.com"><img src="https://img.shields.io/badge/EMAIL-12151C?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
+</p>
 
 ---
 
@@ -106,26 +104,21 @@ flowchart LR
 
 ### Tech Stack
 
-<div align="center">
-
-| Domain | Stack |
-| :--- | :--- |
-| **Frontend & Mobile** | `TypeScript` · `Next.js 15/16` · `React 19` · `Tailwind CSS` · `Shadow DOM` · `Three.js` · `Motion.dev` · `Capacitor` · `PWA` · `Leaflet GIS` |
-| **Backend & Data** | `NestJS 11` · `Node.js` · `PostgreSQL 16 (pgvector, FORCE RLS)` · `Redis` · `RabbitMQ` · `Socket.io` · `Pusher` · `C# / .NET 10` · `Rust / Axum` · `PHP` |
-| **AI, Voice & Web3** | `Claude API` · `Gemini API` · `RAG & Eval Suites` · `MCP` · `Twilio Voice AI` · `Solidity (ERC-721 / ERC-4337)` · `Hardhat` · `Groth16 ZK` · `Ed25519 IBFT` |
-| **Security & DevOps** | `Docker` · `GitHub Actions` · `CodeQL` · `Gitleaks` · `Trivy` · `OWASP ZAP` · `Jest` · `Helmet` · `scrypt / 2FA` |
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nestjs,nodejs,postgres,redis,rabbitmq,cs,dotnet,rust,solidity,php,docker,githubactions,threejs&perline=9" alt="Tech Stack Icons" />
+</p>
 
 ---
 
 ### GitHub Activity
 
-<div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=12151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=A1A8B8" alt="GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=12151C&title_color=2DD4BF&text_color=A1A8B8" alt="Top Languages" />
-</div>
+<p align="center">
+  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MirEashanZaman&show_icons=true&hide_border=true&bg_color=12151C&title_color=2DD4BF&icon_color=2DD4BF&text_color=A1A8B8" alt="GitHub Stats" />
+  <img height="158" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MirEashanZaman&layout=compact&hide_border=true&bg_color=12151C&title_color=2DD4BF&text_color=A1A8B8" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF" alt="Footer Wave" />
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MirEashanZaman&hide_border=true&background=12151C&ring=2DD4BF&fire=2DD4BF&currStreakLabel=EEF0F5&sideLabels=A1A8B8&currStreakNum=EEF0F5&sideNums=EEF0F5&dates=788094" alt="GitHub Streak" />
+</p>
+
+![Footer Wave](https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0B0D11,55:12151C,100:2DD4BF)
