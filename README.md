@@ -1,4 +1,4 @@
-![Mir Eashan Zaman Banner](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0D11,45:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=38&fontColor=EEF0F5&fontAlign=50&fontAlignY=38&desc=Full-Stack%20%7C%20Distributed%20Systems%20%7C%20AI%20%26%20DevSecOps%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=62&animation=fadeIn)
+![Mir Eashan Zaman Banner](https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B0D11,50:12151C,100:2DD4BF&text=MIR%20EASHAN%20ZAMAN&fontSize=36&fontColor=EEF0F5&fontAlign=50&fontAlignY=40&desc=Full-Stack%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%20Engineer&descSize=14&descColor=2DD4BF&descAlignY=64&animation=fadeIn)
 
 <p align="center">
   <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
