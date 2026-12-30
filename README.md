@@ -1,5 +1,6 @@
  <div align="center">
 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070B10,35:17102B,70:3B1B69,100:A855F7&text=MIR%20EASHAN%20ZAMAN&fontSize=42&fontColor=F8F5FF&fontAlign=50&fontAlignY=39&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20DISTRIBUTED%20SYSTEMS%20%E2%80%A2%20AI%20ENGINEERING&descSize=13&descColor=D8B4FE&descAlignY=61&animation=fadeIn" width="100%" alt="Mir Eashan Zaman"/>
 
 <a href="https://mireashanzaman.github.io/MirEashanZaman-Portfolio/">
